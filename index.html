@@ -44,6 +44,33 @@ h3.t:after{content:"";display:block;width:90px;height:4px;margin:12px auto 0;bor
 .card b{display:block;font-size:26px;margin-top:8px}
 .dc{display:inline-flex;align-items:center;gap:8px;margin-top:18px;padding:11px 24px;border-radius:999px;background:#5865f2;color:#fff;text-decoration:none;font-weight:700;font-size:15px;box-shadow:0 0 18px rgba(88,101,242,.5);transition:.2s}.dc:hover{transform:scale(1.07);background:#6d78ff}.dc svg{width:20px;height:20px;fill:#fff}
 .why{max-width:900px;margin:0 auto 28px;background:var(--card);border:1px solid var(--line);border-radius:20px;padding:34px 24px;text-align:center;position:relative;overflow:hidden}.why:before{content:"";position:absolute;left:0;right:0;top:0;height:4px;background:linear-gradient(90deg,var(--red),var(--blue))}.why h4{margin:0 0 14px;font-size:clamp(22px,4vw,30px)}.why>p{color:var(--muted);font-size:17px;line-height:1.7;margin:0 auto 24px;max-width:720px}.perks{display:grid;grid-template-columns:repeat(auto-fit,minmax(190px,1fr));gap:12px}.perks div{border:1px solid var(--line);border-radius:14px;padding:16px 12px;background:rgba(255,255,255,.03)}.perks b{display:block;font-size:17px;margin-bottom:6px}.perks span{color:var(--muted);font-size:14px;line-height:1.5}
+.roster{max-width:900px;margin:0 auto;display:flex;flex-direction:column;gap:10px}.mem{cursor:pointer;display:flex;flex-wrap:wrap;align-items:center;gap:8px 14px;background:var(--card);border:1px solid var(--line);border-left:4px solid var(--blue);border-radius:14px;padding:14px 18px;backdrop-filter:blur(8px);transition:.2s}.mem:nth-child(even){border-left-color:var(--red)}.mem:hover{transform:translateX(4px);border-color:var(--blue)}.mem .nm{font-weight:800;font-size:18px}.mem .cs{font-size:12px;font-weight:700;letter-spacing:1px;padding:4px 10px;border-radius:6px;background:linear-gradient(135deg,var(--red),var(--blue));color:#fff}.mem .rk{display:flex;flex-wrap:wrap;gap:6px;margin-left:auto}.mem .rk span{font-size:13px;padding:4px 11px;border-radius:999px;border:1px solid var(--line);color:var(--muted);background:rgba(255,255,255,.04)}.mem .rk span:first-child{color:#fff;border-color:rgba(255,255,255,.35);font-weight:700}@media(max-width:640px){.mem .rk{margin-left:0}}
+.legend{max-width:900px;margin:0 auto 18px;display:flex;flex-direction:column;gap:10px}.lg{display:flex;flex-wrap:wrap;gap:6px;align-items:center}.lg b{font-size:12px;letter-spacing:2px;text-transform:uppercase;color:var(--muted);margin-right:6px}.lg span{font-size:12px;padding:3px 10px;border-radius:999px;border:1px solid}
+.search,.rules{max-width:900px;margin:0 auto}.search{margin-bottom:16px}.search input{width:100%;padding:14px 20px;border-radius:999px;border:1px solid var(--line);background:var(--card);color:var(--text);font-size:16px;font-weight:600;font-family:inherit;outline:none}.search input:focus{border-color:var(--blue);box-shadow:0 0 0 3px rgba(42,107,255,.3)}.none{display:none;text-align:center;color:var(--muted);padding:22px}.chap{background:var(--card);border:1px solid var(--line);border-radius:14px;margin-bottom:10px;overflow:hidden;backdrop-filter:blur(8px)}.chap summary{cursor:pointer;padding:16px 20px;font-weight:800;font-size:17px;list-style:none;display:flex;align-items:center;gap:12px}.chap summary::-webkit-details-marker{display:none}.chap summary:after{content:"+";margin-left:auto;font-size:24px;color:var(--muted)}.chap[open] summary:after{content:"−"}.chap[open] summary{border-bottom:1px solid var(--line)}.chap .no{flex:none;width:32px;height:32px;border-radius:50%;display:grid;place-items:center;font-size:14px;background:linear-gradient(135deg,var(--red),var(--blue))}.rule{display:flex;gap:14px;padding:12px 20px;line-height:1.6;color:#d5dcf5;font-size:15px}.rule+.rule{border-top:1px solid rgba(255,255,255,.05)}.rule b{flex:none;min-width:44px;color:#fff}.rule.sub{padding-left:48px;color:var(--muted)}.rule.sub b{color:var(--muted);font-weight:600}
+.hero h1{background:linear-gradient(90deg,var(--red),#fff,var(--blue),#fff,var(--red));background-size:200% auto;-webkit-background-clip:text;background-clip:text;animation:shine 6s linear infinite}@keyframes shine{to{background-position:200% center}}
+.lightbar{display:flex;gap:6px;margin-bottom:24px}.lightbar i{width:34px;height:10px;border-radius:6px;background:var(--red);box-shadow:0 0 14px var(--red);animation:lbk .9s infinite}.lightbar i:nth-child(2){animation-delay:.1s}.lightbar i:nth-child(3){animation-delay:.2s}.lightbar i:nth-child(n+4){background:var(--blue);box-shadow:0 0 14px var(--blue);animation-delay:.45s}.lightbar i:nth-child(5){animation-delay:.55s}.lightbar i:nth-child(6){animation-delay:.65s}@keyframes lbk{0%,40%{opacity:1}50%,90%{opacity:.12}100%{opacity:1}}
+.shield{width:104px;margin-bottom:14px;filter:drop-shadow(0 0 18px rgba(90,100,255,.65));animation:flt 4s ease-in-out infinite}@keyframes flt{50%{transform:translateY(-8px)}}
+.stats{display:flex;gap:14px;flex-wrap:wrap;justify-content:center;margin-top:34px}.stat{min-width:130px;padding:16px 22px;border-radius:16px;border:1px solid var(--line);background:var(--card);backdrop-filter:blur(8px)}.stat b{display:block;font-size:36px;font-weight:900;line-height:1.1;background:linear-gradient(90deg,var(--red),var(--blue));-webkit-background-clip:text;background-clip:text;color:transparent}.stat span{font-size:12px;letter-spacing:2px;text-transform:uppercase;color:var(--muted)}
+.glow{position:fixed;left:0;top:0;width:400px;height:400px;border-radius:50%;background:radial-gradient(circle,rgba(110,120,255,.18),transparent 65%);pointer-events:none;z-index:1;will-change:transform}.card{transition:transform .15s,border-color .2s}
+.fab{position:fixed;right:14px;bottom:calc(14px + env(safe-area-inset-bottom,0px));z-index:6;background:var(--card);color:var(--text);border:1px solid var(--line);border-radius:999px;padding:10px 16px;font-size:13px;font-weight:700;cursor:pointer;backdrop-filter:blur(10px)}.fab:hover{border-color:var(--blue)}
+body.noflash .siren,body.noflash .bar,body.noflash .lightbar{display:none}
+@media(prefers-reduced-motion:reduce){.siren{display:none}.bar,.lightbar i,.shield,.hero h1{animation:none}}
+.lb .zc{position:absolute;bottom:calc(18px + env(safe-area-inset-bottom,0px));left:50%;transform:translateX(-50%);display:flex;gap:8px;z-index:2}.lb .zc button{position:static;width:48px;height:48px;font-size:24px}
+.hint,.qi{text-align:center;color:var(--muted);font-size:14px;margin:0 0 14px}.qi{font-size:15px;max-width:640px;margin:-8px auto 22px}
+.radio{width:min(560px,100%);margin-top:30px;text-align:left;background:rgba(3,6,14,.8);border:1px solid var(--line);border-radius:14px;overflow:hidden;font-family:ui-monospace,Consolas,monospace}.rh{display:flex;align-items:center;gap:8px;padding:9px 14px;font-size:11px;letter-spacing:2px;color:var(--muted);border-bottom:1px solid var(--line)}.rh i{width:8px;height:8px;border-radius:50%;background:#34d399;box-shadow:0 0 8px #34d399;animation:lbk 1.2s infinite}.rh span{margin-left:auto}.rl{padding:12px 14px;min-height:112px;font-size:13px;line-height:1.6;color:#cfe0ff}.rl b{color:#6ea0ff}.rl b.k{color:#ff6b81}
+.idm{position:fixed;inset:0;z-index:25;display:none;align-items:center;justify-content:center;padding:20px;background:rgba(2,4,10,.9)}.idm.on{display:flex}.idx{position:absolute;top:calc(16px + env(safe-area-inset-top,0px));right:16px;background:rgba(255,255,255,.1);border:0;color:#fff;font-size:30px;width:52px;height:52px;border-radius:50%;cursor:pointer}.idx:hover{background:var(--blue)}
+.idc{width:min(380px,92vw);border-radius:20px;padding:3px;background:linear-gradient(135deg,var(--red),var(--blue));box-shadow:0 0 60px rgba(90,100,255,.45);transition:transform .15s}.idc .in{border-radius:18px;background:linear-gradient(160deg,#0d1530,#070b1a);padding:22px;position:relative;overflow:hidden}.idc .in:after{content:"";position:absolute;inset:0;background:linear-gradient(115deg,transparent 30%,rgba(255,255,255,.18) 45%,rgba(255,80,120,.12) 50%,rgba(80,140,255,.18) 55%,transparent 70%);background-size:250% 100%;animation:holo 4s linear infinite;pointer-events:none}@keyframes holo{from{background-position:150% 0}to{background-position:-100% 0}}
+.idh{display:flex;align-items:center;gap:12px;margin-bottom:18px}.idh small{display:block;font-size:10px;letter-spacing:3px;color:var(--muted)}.idh b{font-size:13px;letter-spacing:1px}.bd{flex:none;width:44px;height:44px;border-radius:50%;display:grid;place-items:center;background:linear-gradient(135deg,var(--red),var(--blue));font-size:22px}.idt{display:flex;align-items:center;gap:14px;margin-bottom:16px}.av{flex:none;width:64px;height:64px;border-radius:50%;border:3px solid;display:grid;place-items:center;font-size:22px;font-weight:900;background:rgba(255,255,255,.05)}.idn{font-size:22px;font-weight:900;margin:0 0 6px}.idr{display:grid;grid-template-columns:104px 1fr;gap:10px;font-size:14px;margin:0}.idr dt{color:var(--muted);font-size:11px;letter-spacing:2px;text-transform:uppercase;align-self:center}.idr dd{margin:0;font-weight:700}.idbar{margin-top:20px;height:34px;border-radius:6px;background:repeating-linear-gradient(90deg,#fff 0 2px,transparent 2px 5px,#fff 5px 6px,transparent 6px 10px);opacity:.85}
+.qz{max-width:720px;margin:0 auto;background:var(--card);border:1px solid var(--line);border-radius:20px;padding:30px 24px;position:relative;overflow:hidden;backdrop-filter:blur(8px)}.qp{height:6px;border-radius:6px;background:rgba(255,255,255,.1);margin-bottom:16px;overflow:hidden}.qp i{display:block;height:100%;background:linear-gradient(90deg,var(--red),var(--blue));transition:width .4s}.qc{display:block;color:var(--muted);font-size:12px;letter-spacing:2px;text-transform:uppercase;margin-bottom:8px}.qq{font-size:20px;font-weight:800;line-height:1.4;margin:0 0 18px}.qo{display:block;width:100%;text-align:left;margin-bottom:10px;padding:14px 16px;border-radius:12px;border:1px solid var(--line);background:rgba(255,255,255,.04);color:var(--text);font-size:15px;line-height:1.4;font-family:inherit;cursor:pointer;transition:.15s}.qo:hover:not(:disabled){border-color:var(--blue);background:rgba(42,107,255,.15)}.qo.ok{border-color:#34d399;background:rgba(52,211,153,.18)}.qo.bad{border-color:var(--red);background:rgba(255,42,68,.18)}.qe{margin:14px 0 4px;padding:12px 14px;border-radius:12px;background:rgba(255,255,255,.05);color:var(--muted);font-size:14px;line-height:1.5}.qs{text-align:center;font-size:60px;font-weight:900;background:linear-gradient(90deg,var(--red),var(--blue));-webkit-background-clip:text;background-clip:text;color:transparent}.qm{text-align:center;color:var(--muted);line-height:1.6}.qa{display:flex;gap:10px;flex-wrap:wrap;justify-content:center;margin-top:8px}.qz .btn{border:0;cursor:pointer;font-size:15px;padding:12px 24px;font-family:inherit;margin-top:12px}
+.fab.fl{right:auto;left:14px}.fab.up{bottom:calc(60px + env(safe-area-inset-bottom,0px))}
+.seg{display:flex;justify-content:center;gap:6px;flex-wrap:wrap;margin:0 auto 12px}.seg button{background:var(--card);border:1px solid var(--line);color:var(--muted);font-size:14px;font-weight:700;font-family:inherit;padding:9px 16px;border-radius:999px;cursor:pointer;transition:.2s}.seg button:hover{color:var(--text)}.seg button.on{color:#fff;border-color:transparent;background:linear-gradient(135deg,var(--red),var(--blue))}
+.gh{margin:16px 4px 2px;font-weight:800;letter-spacing:2px;text-transform:uppercase;font-size:13px;display:flex;align-items:center;gap:10px}.gh:after{content:"";flex:1;height:1px;background:currentColor;opacity:.3}.gh small{color:var(--muted);letter-spacing:1px;font-weight:600}
+.sh{text-align:center;font-size:22px;margin:0 0 16px}.tips{max-width:900px;margin:0 auto 24px;display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:12px}.tip{cursor:pointer;display:flex;gap:12px;align-items:flex-start;text-align:left;background:var(--card);border:1px solid var(--line);border-radius:14px;padding:14px 16px;color:var(--text);font-family:inherit;transition:.2s}.tip:hover{border-color:var(--blue);transform:translateY(-3px)}.tip .e{font-size:26px}.tip b{display:block;font-size:15px;margin-bottom:2px}.tip span{color:var(--muted);font-size:13px;line-height:1.45;display:block}.tip em{font-style:normal;color:#6ea0ff;font-size:12px;font-weight:700}
+mark{background:rgba(255,210,63,.35);color:#fff;border-radius:3px;padding:0 2px}.rule.flash{background:rgba(42,107,255,.28)}
+.cp{position:fixed;inset:0;z-index:30;display:none;align-items:flex-start;justify-content:center;padding:12vh 16px 16px;background:rgba(2,4,10,.8);backdrop-filter:blur(6px)}.cp.on{display:flex}.cpb{width:min(620px,100%);background:#0a1020;border:1px solid var(--line);border-radius:16px;box-shadow:0 0 60px rgba(42,107,255,.35);overflow:hidden}.cpb input{width:100%;padding:18px 20px;background:none;border:0;border-bottom:1px solid var(--line);color:var(--text);font-size:17px;font-family:inherit;outline:none}#cpl{max-height:50vh;overflow:auto}.cpr{display:flex;gap:12px;align-items:center;padding:11px 18px;cursor:pointer;color:var(--muted)}.cpr.on,.cpr[data-k]:hover{background:rgba(42,107,255,.2)}.cpr b{display:block;font-size:14px;color:var(--text)}.cpr small{font-size:12px;color:var(--muted)}.cpr>span{font-size:20px}
+.rv{opacity:0;transform:translateY(24px);transition:opacity .6s,transform .6s}.rv.in{opacity:1;transform:none}
+.vals{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:16px}.val{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:26px 20px;backdrop-filter:blur(8px)}.val .e{font-size:30px}.val b{display:block;font-size:19px;margin:10px 0 6px}.val p{margin:0;color:var(--muted);font-size:14px;line-height:1.6}
+.steps{max-width:900px;margin:0 auto 28px;display:grid;grid-template-columns:repeat(auto-fit,minmax(190px,1fr));gap:14px}.stp{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:22px 16px 18px;text-align:center}.stp i{display:grid;place-items:center;width:38px;height:38px;margin:0 auto;border-radius:50%;font-style:normal;font-weight:900;background:linear-gradient(135deg,var(--red),var(--blue))}.stp b{display:block;margin:10px 0 6px}.stp p{margin:0;color:var(--muted);font-size:13px;line-height:1.5}
 .apply{max-width:640px;margin:0 auto;text-align:center;background:var(--card);border:1px solid var(--line);border-radius:20px;padding:40px 24px}
 .apply p{color:var(--muted);font-size:18px;line-height:1.6;margin:0 0 26px}
 .btn{display:inline-block;color:#fff;text-decoration:none;font-weight:800;font-size:18px;padding:16px 34px;border-radius:999px;background:linear-gradient(135deg,var(--red),var(--blue));box-shadow:0 0 30px rgba(120,80,255,.5);transition:.2s}
@@ -51,7 +78,7 @@ h3.t:after{content:"";display:block;width:90px;height:4px;margin:12px auto 0;bor
 footer{position:relative;z-index:2;text-align:center;color:var(--muted);font-size:13px;padding:0 12px 28px}
 .lb{position:fixed;inset:0;z-index:20;background:rgba(2,4,10,.94);display:none;align-items:center;justify-content:center;padding:20px}
 .lb.on{display:flex}
-.lb img{max-width:92vw;max-height:86vh;border-radius:12px;box-shadow:0 0 60px rgba(42,107,255,.4)}
+.lb img{max-width:92vw;max-height:86vh;border-radius:12px;box-shadow:0 0 60px rgba(42,107,255,.4);touch-action:none;user-select:none;-webkit-user-drag:none;cursor:zoom-in;transition:transform .12s;transform-origin:center}.lb img.z{cursor:grab}
 .lb button{position:absolute;background:rgba(255,255,255,.1);border:0;color:#fff;font-size:30px;width:52px;height:52px;border-radius:50%;cursor:pointer}
 .lb button:hover{background:var(--blue)}
 .lb .x{top:calc(16px + env(safe-area-inset-top,0px));right:16px}
@@ -60,21 +87,30 @@ footer{position:relative;z-index:2;text-align:center;color:var(--muted);font-siz
 </head>
 <body>
 <div class="bar"></div>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true"><symbol id="dci" viewBox="0 0 24 24"><path d="M20.3 4.4A19.8 19.8 0 0 0 15.4 3l-.2.5a18 18 0 0 0-6.4 0L8.6 3a19.7 19.7 0 0 0-4.9 1.4C.6 9 -.2 13.5.2 18a19.9 19.9 0 0 0 6 3l.7-1.1c-.7-.3-1.3-.6-1.9-1l.5-.4a14 14 0 0 0 12 0l.5.4c-.6.4-1.2.7-1.9 1l.7 1.1a19.9 19.9 0 0 0 6-3c.5-5.2-.8-9.7-3.5-13.6zM8.5 15.3c-1.2 0-2.1-1.1-2.1-2.4s.9-2.4 2.1-2.4 2.2 1.1 2.1 2.4c0 1.3-.9 2.4-2.1 2.4zm7 0c-1.2 0-2.1-1.1-2.1-2.4s.9-2.4 2.1-2.4 2.2 1.1 2.1 2.4c0 1.3-.9 2.4-2.1 2.4z"/></symbol></svg>
 <div class="siren"><i class="r"></i><i class="b"></i></div>
 
 <nav id="nav">
   <button class="on" data-t="home">Kezdőlap</button>
   <button data-t="gal">Képgaléria</button>
   <button data-t="lead">Frakció Vezetőség</button>
+  <button data-t="tagok">Állomány</button>
+  <button data-t="szab">Frakció Szabályzat</button>
+  <button data-t="quiz">Kvíz</button>
   <button data-t="apply">Jelentkezés</button>
 </nav>
 
 <main>
   <section id="home" class="on">
     <div class="hero">
+      <div class="lightbar"><i></i><i></i><i></i><i></i><i></i><i></i></div>
+      <svg class="shield" viewBox="0 0 100 120" aria-hidden="true"><defs><linearGradient id="sg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#ff2a44"/><stop offset="1" stop-color="#2a6bff"/></linearGradient></defs><path d="M50 4 92 20v42c0 28-22 46-42 54C30 108 8 90 8 62V20z" fill="#0b1124" stroke="url(#sg)" stroke-width="5" stroke-linejoin="round"/><polygon points="50,26 55.3,40.7 70.9,41.2 58.6,50.8 62.9,65.8 50,57 37.1,65.8 41.4,50.8 29.1,41.2 44.7,40.7" fill="url(#sg)"/><text x="50" y="96" text-anchor="middle" font-family="Arial" font-weight="900" font-size="15" fill="#fff" letter-spacing="2">ORFK</text></svg>
       <h1>LiteFox V2 RP</h1>
       <h2><span>ORFK</span> Frakció</h2>
       <p>Szolgálunk és védünk. Légy te is a rendőrség tagja!</p>
+      <a class="dc" style="margin-top:24px;font-size:17px;padding:14px 30px" href="https://discord.gg/N3HsMRrC39" target="_blank" rel="noopener"><svg><use href="#dci"/></svg>Csatlakozz a Discord szerverhez</a>
+      <div class="stats" id="stats"></div>
+      <div class="radio"><div class="rh"><i></i>RÁDIÓFORGALOM • 107 MHz<span>MINTA</span></div><div class="rl" id="rl"></div></div>
     </div>
   </section>
 
@@ -92,6 +128,29 @@ footer{position:relative;z-index:2;text-align:center;color:var(--muted);font-siz
     </div>
   </section>
 
+  <section id="tagok">
+    <h3 class="t">Állomány</h3>
+    <div class="search"><input id="q" type="search" placeholder="Keresés név, hívójel, rang vagy alosztály szerint…" autocomplete="off"></div>
+    <div class="seg" id="seg"><button class="on" data-v="list">Lista</button><button data-v="rang">Rendfokozat szerint</button><button data-v="osz">Alosztály szerint</button></div>
+    <p class="hint">Kattints egy tagra a szolgálati igazolványáért.</p>
+    <div class="roster" id="roster"></div>
+    <div class="none" id="none">Nincs találat.</div>
+  </section>
+
+  <section id="szab">
+    <h3 class="t">Frakció Szabályzat</h3>
+    <h4 class="sh">Dióhéjban</h4>
+    <div class="tips" id="tips"></div>
+    <div class="search"><input id="rq" type="search" placeholder="Keresés a szabályzatban (szó vagy pontszám, pl. 6.4.1)…" autocomplete="off"></div>
+    <div class="rules" id="rules"></div>
+  </section>
+
+  <section id="quiz">
+    <h3 class="t">Szabályzat Kvíz</h3>
+    <p class="qi">Teszteld, mennyire ismered a frakció szabályzatát! 9 kérdés, minden válasz után magyarázatot kapsz.</p>
+    <div class="qz" id="qz"></div>
+  </section>
+
   <section id="apply">
     <h3 class="t">Jelentkezés</h3>
     <div class="why">
@@ -107,17 +166,26 @@ footer{position:relative;z-index:2;text-align:center;color:var(--muted);font-siz
     <div class="apply">
       <p>Itt tudsz jelentkezni a frakcióhoz! Kattints az alábbi gombra, töltsd ki az űrlapot, és hamarosan felvesszük veled a kapcsolatot.</p>
       <a class="btn" href="https://forms.gle/UjBXLpeUTvtXvLnSA" target="_blank" rel="noopener">Jelentkezés most →</a>
+      <div><a class="dc" style="margin-top:20px" href="https://discord.gg/N3HsMRrC39" target="_blank" rel="noopener"><svg><use href="#dci"/></svg>Discord szerver</a></div>
     </div>
   </section>
 </main>
 
+<button class="fab fl" id="cpBtn" type="button">🔎 Keresés · Ctrl+K</button>
+<button class="fab up" id="sndBtn" type="button">🔇 Sziréna: KI</button>
+<button class="fab" id="sirenBtn" type="button">🚨 Villogó: BE</button>
 <footer>© LiteFox V2 RP – ORFK Frakció</footer>
+
+<div class="cp" id="cp"><div class="cpb"><input id="cpi" placeholder="Keress: fül, tag, hívójel, szabálypont… (Esc: bezár)" autocomplete="off"><div id="cpl"></div></div></div>
+
+<div class="idm" id="idm"><button class="idx" id="idx" aria-label="Bezárás">×</button><div class="idc" id="idc"></div></div>
 
 <div class="lb" id="lb">
   <button class="x" id="cl" aria-label="Bezárás">×</button>
   <button class="p" id="pv" aria-label="Előző">‹</button>
   <img id="big" alt="">
   <button class="n" id="nx" aria-label="Következő">›</button>
+  <div class="zc"><button id="zo" aria-label="Kicsinyítés">−</button><button id="zr" aria-label="Alaphelyzet" style="font-size:15px;width:auto;padding:0 18px;border-radius:999px">100%</button><button id="zi" aria-label="Nagyítás">+</button><button id="zp" aria-label="Diavetítés">▶</button></div>
 </div>
 
 <script>
@@ -146,13 +214,374 @@ list.forEach((src, i) => {
   grid.appendChild(b);
 });
 
+// TAGOK LISTÁJA: [név, hívójel, [rangok...]] – ebben a sorrendben jelennek meg.
+const TAGOK = [
+["Kis Attila","TITAN-01",["Altábornagy"]],
+["Ronda Botond","TITAN-02",["Vezérőrnagy","Osztályvezető","Közrendvédelmi Főosztály"]],
+["Kerekes Hunor","TITAN-03",["Vezérőrnagy","Osztályvezető","Légirendészeti Szolgálat"]],
+["Ákos West","OKMANY-301",["Alezredes","Osztályvezető","Közlekedésrendészeti Főosztály"]],
+["Nagy Ádám","AKCIO-21",["Hadnagy","Osztályvezető","Bűnügyi Bevetési Osztály"]],
+["John Cartel","OKMANY-304",["Főtörzszászlós","Osztályvezető-helyettes","Közlekedésrendészeti Főosztály"]],
+["Mason Carter","OKMANY-302",["Főtörzszászlós","Közlekedésrendészeti Főosztály"]],
+["Váradi Ádám","OKMANY-303",["Főtörzszászlós","Motoros","Közlekedésrendészeti Főosztály"]],
+["Nagy Gábor","TATAR-111",["Főtörzsőrmester","Járőr","Közrendvédelmi Főosztály"]],
+["Németh András","TATAR-121",["Főtörzsőrmester","Járőr","Közrendvédelmi Főosztály"]],
+["Tóth István","TATAR-102",["Főtörzsőrmester","Közrendvédelmi Főosztály"]],
+["Mészáros Márk","AKCIO-27",["Főtörzsőrmester","Osztályvezető-helyettes","Bűnügyi Bevetési Osztály"]],
+["David Cortez","TATAR-106",["Törzsőrmester","Osztályvezető-helyettes","Közrendvédelmi Főosztály"]],
+["Nagy Norbert","TATAR-105",["Próbaidős Őrmester","Járőr","Közrendvédelmi Főosztály"]],
+["Kovacs Turbo","TATAR-107",["Próbaidős Őrmester","Közrendvédelmi Főosztály"]]
+];
+const esc = s => String(s).replace(/[&<>"]/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
+const RANG = {"Altábornagy":"#ffd23f","Vezérőrnagy":"#ff9f1c","Alezredes":"#ff4d6d","Hadnagy":"#c084fc","Főtörzszászlós":"#2dd4bf","Főtörzsőrmester":"#4d8dff","Törzsőrmester":"#4ade80","Próbaidős Őrmester":"#a3e635"};
+const OSZT = {"Közrendvédelmi Főosztály":"#3b82f6","Közlekedésrendészeti Főosztály":"#f59e0b","Bűnügyi Bevetési Osztály":"#ef4444","Légirendészeti Szolgálat":"#38bdf8"};
+const pill = (r, c) => '<span style="color:' + c + ';border-color:' + c + '77;background:' + c + '1f">' + esc(r) + '</span>';
+const tag = r => { const c = RANG[r] || OSZT[r]; return c ? pill(r, c) : '<span>' + esc(r) + '</span>'; };
+const leg = (t, m) => '<div class="lg"><b>' + t + '</b>' + Object.keys(m).map(k => pill(k, m[k])).join('') + '</div>';
+document.getElementById('roster').innerHTML = TAGOK.map(([n, cs, rk], i) =>
+  '<div class="mem" data-i="' + i + '"><span class="nm">' + esc(n) + '</span><span class="cs">' + esc(cs) + '</span><div class="rk">' + rk.map(tag).join('') + '</div></div>').join('');
+
+const qi = document.getElementById('q'), none = document.getElementById('none');
+qi.addEventListener('input', () => {
+  const v = qi.value.trim().toLowerCase(); let n = 0;
+  document.querySelectorAll('#roster .mem').forEach(m => { const ok = m.textContent.toLowerCase().includes(v); m.style.display = ok ? '' : 'none'; if (ok) n++; });
+  none.style.display = n ? 'none' : 'block';
+});
+
+const SZAB = [
+['Alapvető szabályok és tudnivalók', [
+['1.1','Ahogy a szerver, úgy a frakció is magyar jogrendre épül, amely alapvető tudnivalóit egy tananyagban részleteztünk, ezáltal minden frakciótagnak kötelessége a részéről elvárható legmagasabb szintű RP tudást alkalmazni minden szituáció során a leírtak használatával.'],
+['1.1.1','A frakció teljes mértékben a realitást igyekszik tükrözni, így kiemelten elvárjuk tagjainktól azt, hogy ők is így álljanak hozzá, így mindenkinek minőségi játékélményt tudunk nyújtani.'],
+['1.2','A rendőrség állami feladatokat ellátó, fegyveres rendvédelmi szerv, amely a szerveren országos hatáskörű, egységes és hierarchikus felépítésű szervezet. A frakció hierarchikus működésre épül fel, ami alá- és fölérendeltségi viszonyokat hoz létre.'],
+['1.3','A hierarchikus rendszernek köszönhetően a frakció rendfokozati rendszert követ, mely biztosítja a fent már említett rendeltségi viszonyokat. Ennek értelmében az alacsonyabb rendfokozatban lévő tagok kötelesek a felöttük magasabb rendfokozatban lévő tagoknak az utasításait, parancsait követni, ameddig az nem megy át a realitás határán túl.'],
+['1.4','A rendőrség alapvető szabályzata az ebben a csatornában leírtak, elsősorban az itt, illetőleg a tananyagban leírtak szerint kell cselekedni a szerveren. Az osztályok által létrehozott saját szabályok csak másodlagosak. (értsd: ha valami ellenkezőleg szerepel az osztály szabályzatában ehhez a szabályzathoz képest, úgy ez a szabályzat a mérvadó.)'],
+['1.5','A frakcióban szigorúan tilos előléptetést, vagy szolgálati beosztás emelését kérni és figyelmeztetést von maga után.'],
+['1.6','Mindenki köteles a gépjárműpark és a ruházatok csatornában leírtak szerint azt a számára használható gépjárművet és ruházatot használni, amelyet előírtak a rendfokozatához vagy az osztályához. Azokon változtatni engedély nélkül szigorúan tilos, 2. db figyelmeztetést von maga után. Szolgálatban továbbá mindenki köteles a számára kötelezően előírt egyenruha viselése, civil szolgálati ruházat használata szigorúan tilos.'],
+['1.6.1','Tilos a civil, magántulajdonban lévő járművek használata szolgálati idő alatt kivéve engedéllyel a leadertől vagy alleadertől, továbbá szigorúan tilos szolgálatban a frakcióval nem összefüggésbe hozható tevékenységek végzése. (pl.: kereskedés, munkák, stb.)'],
+['1.7','A frakcióból való kilépést Frakció Jump követ, melynek időtartama attól függ, hogy az adott frakció tag a kilépés előtt mennyi időt töltött el aktívan a frakcióban. (aktívan: inaktivitás nem számít bele, valamint ha szándékosan nem jár fel a szerverre.)'],
+['1.8','A próbaidő időtartama alatt ha bármikor kilép a frakció tag a frakcióból, abban az esetben a legmagasabb Frakció Jump időtartamát kapja meg.'],
+['1.9','Szolgálatban szigorúan tilos illegális tevékenységet végezni, továbbá a szolgálati felszerelésekkel visszaélni szolgálatban és szolgálaton kívül is.'],
+['1.10','Amennyiben valaki másik szerveren lát el leader/al-leaderi feladatokat a frakcióban nem szerezhet magasabb rendfokozatot mint főtörzszászlós.']
+]],
+['Intézkedések, előállítás', [
+['2.1','Szigorúan tilos intézkedés alá vonni játékosokat úgy, hogy annak nincs egy alapja. Intézkedést csak akkor lehet kezdeményezni, ha a játékos legalább egy közlekedési szabálysértést követett el, vagy vele kapcsolatban megalapozottan bűncselekmény elkövetésének gyanúája áll fenn.'],
+['2.1.1','A tananyagban megtalálható minden információ azzal kapcsolatban, hogy mikor lehet igazoltatni egy játékost.'],
+['2.2','A frakció tag köteles magát az igazoltatás kezdetén igazolni magát mint rendőr a tananyagban leírtak szerint. (név, rendfokozat, osztály, jelvényszám)'],
+['2.3','Az igazoltatás teljes ideje alatt a frakció tag köteles tisztelettudó és normális magatartást tanúsítani, továbbá a viccelődést mellőzni.'],
+['2.4','Ruházatot és csomagtartót csak fokozott ellenőrzés esetén szabad átvizsgálni.'],
+['2.5','Az intézkedés teljes ideje alatt a tananyagban leírtak a mérvadóak, ez kiterjed az intézkedés teljes menetére, a rádiózásra.'],
+['2.6','Előállításra kizárólag akkor kerülhet sor, ha a játékos személyazonossága nem állapítható meg, ha bűncselekmény elkövetésével gyanúsítható, ha szabálysértést követett el és az eljárás más módon nem biztosítható, illetve ha körözés alatt áll. Előállítható továbbá az a játékos is, aki a rendőri intézkedésnek ellenszegül, vagy annak végrehajtását akadályozza.'],
+['2.7','Az előállítás kezdetén mindenképpen tájékoztatni kell a játékost arról, hogy miért lesz előállítva ezt még a beszállítás előtt meg kell tenni. Csak úgy, indok nélkül nem lehet bevinni senkit.'],
+['2.8','A kihallgatás előtt a játékost meg kell kérdezni hogy tudja e a jogait. Abban az esetben kell tájékoztatnia jogairól amennyiben ezekkel nincsen tisztában.'],
+['2.9','A kihallgatás során tilos a fenyegetés, a megtévesztés vagy a jogellenes nyomásgyakorlás.']
+]],
+['Szolgálati felszerelések, kényszerítő eszközök, lőfegyverek', [
+['3.1','Mindenki köteles a számára előírt szolgálati felszereléseket magánál tartani, azoktól eltérni nem lehet, olyat használni ami számodra nem megengedett szintén tilos.'],
+['3.2','Kisgépfegyvert kizárólag a Bűnügyi Bevetési Osztály kommandósai alkalmazhatnak, sima járőr esetében szigorúan tilos maroklőfegyvernél nagyobb fegyvert használni.'],
+['3.3','A lőfegyvert szigorúan tilos megfélemlítésre alkalmazni. Alkalmazása csak akkor lehetséges, ha életveszély áll fenn.'],
+['3.3.3','A tananyagban megtalálható minden információ a lőfegyverhasználatról, így az a mérvadó.'],
+['3.4','Kényszerítő eszközök alkalmazása előtt minden esetben kötelező a szóbeli felszólítás, mely a tananyagban megtalálható.'],
+['3.5','Szigorúan tilos szolgálaton kívül a frakció tagnak magánál tartani a szolgálati felszereléseket, továbbá szigorúan tilos nem szolgálati célokra alkalmazni azokat, beleértve a szolgálati lőfegyvereket is.'],
+['3.5.1','Ennek elmulasztása a legsúlyosabb szankciót vonja maga után.'],
+['3.5.2','Szolgálati lőfegyver szolgálaton kívüli tartásának és hordásának engedélyezését csak leader és alleader adhat, erről papír-t kötelesek írni.'],
+['3.6','A sokkoló alkalmazására akkor kerülhet sor, ha a rendőri intézkedéssel szemben a játékos támadó jellegű ellenállást tanúsít, és az intézkedés más kényszerítő eszközzel nem hajtható végre eredményesen.'],
+['3.6.1','Illetőleg akkor, ha a személy magatartása közvetlen veszélyt jelent önmagára, a rendőrre vagy más személyek testi épésségére.'],
+['3.7','A kényszerítő eszközök nem használhatóak megfélemlítésre.'],
+['3.8','Szigorúan tilos indokolatlanul /szórakozásból, tesztelésből/ sokkolgatni más játékosokat, beleértve az ismerősöket és a barátokat is.'],
+['3.9','A bilincset csak addig kell alkalmazni, amíg az intézkedés célja megköveteli. Amint a veszély vagy az ellenállás megszűnik, a bilincset el kell távolítani a játékosról.']
+]],
+['Rádióforgalmazási szabályok', [
+['4.1','Ahogy az első fejezetben megemlítésre került, a frakció magyar jogrendre épül, így a rádión szigorúan tilos az amerikai rádiófóniák és szkenner kódok alkalmazása (pl.: 10-4, CODE-3 és társai).'],
+['4.1.1','Ezek alkalmazása azonkívül, hogy rontja mások játékélményét idegesítő is, így a frakción belül ezek alkalmazása azonnali figyelmeztetést von maga után.'],
+['4.2','A rádióforgalmazásban mindenki a saját hívójelét használja, amelyet az osztály vezetője számára kijelölt, kivétel ez alól a gépkocsizó járőrszolgálat teljesítése, abban az esetben, ha az autóban más rendőrök is tartózkodnak.'],
+['4.2.1','Ha valakivel szolgálatot teljesítünk, a rádión a sofőr hívójelét használjuk, nem a sajátunkat.'],
+['4.3','Figyeljünk egymásra, egymás szavába ne vágjunk bele. Kizárólag akkor kezdjük el forgalmazni, ha a másik játékos már abbahagyta azt.'],
+['4.4','A rádión tilos a tegeződés, a trágár szóhasználat, egymással szembeni tiszteletlen megnyilvánulás, egy adott szituáció véleményezése.'],
+['4.5','A rádióforgalom terhelése, azon pontatlan vagy érdektelen és/vagy érthetetlen forgalmazás szigorúan tilos. Törekedjünk a minél szakszerűbb rádióforgalmazások végrehajtására.'],
+['4.6','A rádióforgalmazási mintákat a tananyagban lehet megtalálni, azok alkalmazása mindenki számára kötelező.'],
+['4.7','A szolgálat felvételét követően minden frakció tag köteles a számára előírt rádiófrekvenciára felcsatlakozni, és jelenteni. (107 vagy 107.1 MHz)']
+]],
+['Járőzésre vonatkozó szabályok', [
+['5.1','A járőrszolgálat megkezdését minden esetben a rádióforgalmazási mintákban előírtak szerint kötelező jelenteni.'],
+['5.2','Igyekezzünk páros járőrszolgálat teljesítésére, ha valaki felveszi a szolgálatot törekedjünk arra, hogy közös egységet alkossunk.'],
+['5.2.1','Ezek ellenőrzését a frakció leaderek végzik, ha mindenki külön kocsiban fog járőrözni (engedély nélkül), abban az esetben figyelmeztetések kerülhetnek kiosztásra.'],
+['5.2.2','A járőrszolgálati párokat eligazítás céljából minimum tiszti rendfokozatban tartózkodó rendőr eloszthatja bármikor, viszont azt előtte egy sorakozónak kell megelőznie.'],
+['5.3','Járőrszolgálatot szigorúan tilos civil, a frakcióval nem összefüggésbe hozható gépjárművel végezni.'],
+['5.4','Mindenki köteles a számára használható gépjárművel járőrszolgálatot végezni.'],
+['5.4.1','Az 5.4 pont kivétele az, ha egy frakció leadertől engedélyt kapott más gépjármű használatára.'],
+['5.5','Próbaidős őrmesterek nem teljesíthetnek egyedül szolgálatot, minden esetben csatlakozniuk kell valaki mellé.'],
+['5.5.1','Kivétel ez alól, ha nincs más frakció tag a szerveren, vagy ha arra a frakció leadertől engedélyt kapott.'],
+['5.6','Szigorúan tilos indokolatlanul a megkülönböztető fény- és hangjelzés használata. A feljogosító indokok a tananyagban találhatóak meg.'],
+['5.6.1','Az indokolatlan villogó és/vagy szíréna használata dupla figyelmeztetést von maga után. Ha sietsz valahova indulj el oda hamarabb.'],
+['5.7','Szigorúan tilos nem azonos frakció taggal közös járőrszolgálatot teljesíteni szolgálati autóval. (pl.: NAV)'],
+['5.7.1','Az vonatkozik ellenkezőleg is: nem megengedett más frakcióban lévő játékoshoz csatlakozni járőrözni.'],
+['5.7.2','Nem azonos frakció tagjait visszavinni a saját Hq-jukra engedélyezett, de ez esetben a megkülönböztető jelzés használata továbbra sem engedélyezett és radión jelenteni kell hogy az adott tagállomás nem lesz elérhető.'],
+['5.8','Szigorúan tilos olyan játékosokat beültetni, illetőleg velük együtt kocsikázni nem szükséges intézkedés céljából, akik nem tartoznak a frakcióba (pl: ismerősök, haverok).']
+]],
+['Magatartásra vonatkozó szabályok', [
+['6.1','Minden frakció tag köteles a másik frakció tag, illetőleg a játékosok felé megadni az elvárható tiszteletet.'],
+['6.1.1','Akkor sem kell elkezdeni flegmázni és beszólogatni, ha a másik játékos azt teszi.'],
+['6.2','Más frakciót értesíteni (pl: mentőszolgálat, katasztrófavédelem) nem felhívás formájában kell. Minden frakciónak van saját rádiófrekvenciája, továbbá a telefonos segélyhívó is működik, melyen keresztül el lehet őket érni.'],
+['6.2.1','A felhívás lehetőséget kizárólag nagyobb volumenű eseményeknél (pl.: rablásoknál, üldözésnél) lehet alkalmazni.'],
+['6.2.2','Saját frakció társak elérésére sem lehet használni a felhívás lehetőségét, arra van a telefon és a rádió (pl: sorakozó elrendelésekor).'],
+['6.3','A szerveren - a szerver szabályzat értelmében - szigorúan tilos a PIT manőver.'],
+['6.4','Szigorúan tilos kerékre lőni üldözés közben. NEM AMERIKÁBAN VAGYUNK.'],
+['6.4.1','Kerékre lőni kizárólag abban az esetben lehet, ha a felszólítások elérték alapesetben a 10.-et (leader, alleader adhat ki előbb tűzparancsot, de akkor is minimum a 4. után), és a menekülő forgalomtól elzárt területen, vagy a város külterületén halad (belvárosban tilos lövöldözni.)'],
+['6.5','Mindenki köteles a beosztásának megfelelően részt venni a mindennapi RP szituációkban. Az okoskodást, a parancsolgást olyan személyektől, akiknek arra nincs lehetőségük nem toleráljuk.']
+]],
+['Járőrszolgálatra vonatkozó szabályok', [
+['7.1','Egyedül szigorúan tilos járőrszolgálatot teljesíteni, kivétel ez alól a lent felsorolt kivételek. Ha valaki felveszi a szolgálatot és azonos osztályban vagytok akkor köteles vagy felvenni őt az egységedbe.'],
+['7.1.1','Kivételek: ha más osztályban van az adott frakció tag (pl: te közrendvédelmis vagy, ő bűnügyi bevetésis = nem mehettek együtt)'],
+['7.1.2','Kivétel lehet az is, ha egy állományvezető (frakció leader) az egyedüli járőrszolgálatra engedélyt adott.'],
+['7.2','Ha egyedül vagy fent a szerveren az adott osztályból, akkor engedély nélkül is ki lehet menni járőrszolgálatba, viszont ha valaki felveszi a szolgálatot aki azonos osztályban van veled, úgy abban az esetben köteles vagy őt felvenni.'],
+['7.3','A Bűnügyi Bevetési Osztály amennyiben bűnügyi portyát teljesít közlekedési szabálysértések végett nem vonhat intézkedés alá más játékosokat.'],
+['7.3.1','Kivétel ez alól akkor, ha a ruházatok csatornában megtalálható „Közrendvédelmi Főosztály szolgálati öltözet” ruházatot viselik. Viszont ekkor nem láthatnak el bűnügyi bevetési feladatokat, és kisgépfegyvert sem viselhetnek magüknál és jelölt (matricázott) gépjárművel teljesíthetnek szolgálatot.']
+]],
+['Kutyavezetőkre vonatkozó szabályok', [
+['8.1','Kutyás járőrszolgálat teljesítése esetén a rendőr köteles a Kutyavezetői szolgálati öltözetet viselni.'],
+['8.2','A kutyával szigorúan tilos visszaélni, azzal szórakozni, másokat megtámadni.'],
+['8.3','Kutyás járőrszolgálat teljesítése esetén tilos igazoltatni, valakit nem bűncselekmény észlelése esetén intézkedés alá vonni.'],
+['8.4','A kutyás rendőr kizárólag más rendőr által kezdeményezett intézkedéshez csatlakozhat abban az esetben, ha azt rádión kérvényezték.'],
+['8.5','Az átkutatás(ok) előtt szóbeli felszólításnak kell azt megelőznie, hogy az intézkedés alá vont játékos tudjon róla, hogy a jármű/ vagy saját maga átkutatásra fog kerülni.'],
+['8.6','Kutyás járőrszolgálatot kizárólag jelölt (matricázott) szolgálati gépjárművel lehet ellátni, így jelöletlen autóval nem lehet.'],
+['8.7','Amennyiben közös járőrszolgálatot teljesítesz egy másik kutyavezetővel, abban az esetben az egységben kizárólag egy kutya lehet.'],
+['8.8','A kutyát a realitás határain belül szolgálaton kívül is magaddal viheted, de ebben az esetben szolgálati célokra és az azok miatt kialakított funkciókat nem használhatod.']
+]],
+['Szolgálatirányító parancsnoki beosztásra vonatkozó szabályok, az állományt érintő tudnivalók', [
+['9.1','A szolgálatparancsnok utasítását, kérését rendfokozattól és beosztástól függetlenül mindenkinek végre kell hajtania.'],
+['9.2','Amennyiben van elérhető szolgálatparancsnok, a beérkező riasztásokra és küldésekre kizárólag az ő utasítását követően lehet megkezdeni a vonulást.'],
+['9.2.1','A szolgálatparancsnok határozza meg azt is, hogy szükséges-e a megkülönböztető fény- és hangjelzés használata vonulás közben.']
+]],
+['Szolgálati gépjárművek átalakítására vonatkozó szabályok', [
+['10.1','A Közlekedésrendészeti Főosztály ún. „pofátlanító” szolgálati gépjárműveit (a rendőri jelleg nélküli Skoda Octavia-t) átszínezheti a következő színekre: piros, fehér, fekete, szürke, és az alap gyári kék színre.'],
+['10.1.1','A nagyon élénk, rikító szín a felsorolt színeknél sem engedélyezett.'],
+['10.1.2','Más szín a felsoroltokon kívül nem engedélyezett.'],
+['10.2','A Bűnügyi Bevetési Osztály NEM színezheti át más színre a jelöletlen Skoda Octavia-t.'],
+['10.3','A tiszti és afeletti rendfokozati csoportba tartozó rendőrök a jelöletlen Audi S3-at fehér, fekete és szürke színre színezhetik át.'],
+['10.4','Az átszínezést a rendőr saját felelősségre végzi, annak összegét a vezetőség NEM fizeti vissza.']
+]]
+];
+document.getElementById('rules').innerHTML = SZAB.map(([t, r], i) =>
+  '<details class="chap"' + (i ? '' : ' open') + '><summary><span class="no">' + (i + 1) + '</span>' + esc(t) + '</summary>' +
+  r.map(([n, x]) => '<div class="rule' + (n.split('.').length > 2 ? ' sub' : '') + '"><b>' + n + '</b><span>' + esc(x) + '</span></div>').join('') + '</details>').join('');
+
+const STAT = [[TAGOK.length, 'Fő állomány']];
+const st = document.getElementById('stats');
+st.innerHTML = STAT.map(([n, l]) => '<div class="stat"><b data-n="' + n + '">0</b><span>' + l + '</span></div>').join('');
+st.querySelectorAll('b').forEach(b => { const n = +b.dataset.n, t0 = performance.now(); (function f(t){ const p = Math.min(1, (t - t0) / 1400); b.textContent = Math.round(n * (1 - Math.pow(1 - p, 3))); if (p < 1) requestAnimationFrame(f); })(t0); });
+
+if (matchMedia('(pointer:fine)').matches) {
+  const g = document.createElement('div'); g.className = 'glow'; document.body.appendChild(g);
+  addEventListener('mousemove', e => { g.style.transform = 'translate(' + (e.clientX - 200) + 'px,' + (e.clientY - 200) + 'px)'; });
+  document.querySelectorAll('.card').forEach(c => {
+    c.addEventListener('mousemove', e => { const r = c.getBoundingClientRect(), x = (e.clientX - r.left) / r.width - .5, y = (e.clientY - r.top) / r.height - .5; c.style.transform = 'perspective(700px) rotateY(' + x * 14 + 'deg) rotateX(' + (-y * 14) + 'deg) scale(1.03)'; });
+    c.addEventListener('mouseleave', () => c.style.transform = '');
+  });
+}
+const sb = document.getElementById('sirenBtn');
+sb.onclick = () => { const off = document.body.classList.toggle('noflash'); sb.textContent = off ? '🚨 Villogó: KI' : '🚨 Villogó: BE'; };
+
 const lb = document.getElementById('lb'), big = document.getElementById('big');
 let cur = 0;
-function open(i){ cur = (i + list.length) % list.length; big.src = list[cur]; lb.classList.add('on'); }
-function close(){ lb.classList.remove('on'); }
+function open(i){ cur = (i + list.length) % list.length; big.src = list[cur]; zoomReset(); lb.classList.add('on'); }
+function close(){ slideStop(); lb.classList.remove('on'); }
 document.getElementById('cl').onclick = close;
 document.getElementById('pv').onclick = () => open(cur - 1);
 document.getElementById('nx').onclick = () => open(cur + 1);
+
+// ---- Galéria nagyítás ----
+const Z = {s: 1, x: 0, y: 0};
+function zApply() { big.style.transform = 'translate(' + Z.x + 'px,' + Z.y + 'px) scale(' + Z.s + ')'; big.classList.toggle('z', Z.s > 1); document.getElementById('zr').textContent = Math.round(Z.s * 100) + '%'; }
+function zoomReset() { Z.s = 1; Z.x = 0; Z.y = 0; zApply(); }
+function zoomBy(f, cx, cy) { const ns = Math.min(6, Math.max(1, Z.s * f)), k = ns / Z.s; Z.x = cx - (cx - Z.x) * k; Z.y = cy - (cy - Z.y) * k; Z.s = ns; if (ns === 1) { Z.x = 0; Z.y = 0; } zApply(); }
+const cxy = e => [e.clientX - innerWidth / 2, e.clientY - innerHeight / 2];
+document.getElementById('zi').onclick = () => zoomBy(1.5, 0, 0);
+document.getElementById('zo').onclick = () => zoomBy(1 / 1.5, 0, 0);
+document.getElementById('zr').onclick = zoomReset;
+lb.addEventListener('wheel', e => { e.preventDefault(); const [x, y] = cxy(e); zoomBy(e.deltaY < 0 ? 1.2 : 1 / 1.2, x, y); }, {passive: false});
+big.addEventListener('dblclick', e => { if (Z.s > 1) zoomReset(); else { const [x, y] = cxy(e); zoomBy(2.5, x, y); } });
+const ptr = new Map(); let d0 = 1, s0 = 1;
+big.addEventListener('pointerdown', e => { big.setPointerCapture(e.pointerId); ptr.set(e.pointerId, {x: e.clientX, y: e.clientY}); big.style.transition = 'none'; if (ptr.size === 2) { const [a, b] = [...ptr.values()]; d0 = Math.hypot(a.x - b.x, a.y - b.y) || 1; s0 = Z.s; } });
+big.addEventListener('pointermove', e => {
+  const p = ptr.get(e.pointerId); if (!p) return;
+  if (ptr.size === 2) { p.x = e.clientX; p.y = e.clientY; const [a, b] = [...ptr.values()]; const ns = Math.min(6, Math.max(1, s0 * Math.hypot(a.x - b.x, a.y - b.y) / d0)); zoomBy(ns / Z.s, (a.x + b.x) / 2 - innerWidth / 2, (a.y + b.y) / 2 - innerHeight / 2); }
+  else if (Z.s > 1) { Z.x += e.clientX - p.x; Z.y += e.clientY - p.y; p.x = e.clientX; p.y = e.clientY; zApply(); }
+});
+const pend = e => { ptr.delete(e.pointerId); big.style.transition = ''; };
+big.addEventListener('pointerup', pend); big.addEventListener('pointercancel', pend);
+
+// ---- Szolgálati igazolvány ----
+const idm = document.getElementById('idm'), idc = document.getElementById('idc');
+function showId(i) {
+  const [n, cs, rk] = TAGOK[i], rank = rk[0], dept = rk.find(x => OSZT[x]), roles = rk.slice(1).filter(x => !OSZT[x]), col = RANG[rank] || '#9aa6c7', ini = n.split(' ').map(w => w[0]).slice(0, 2).join('');
+  idc.innerHTML = '<div class="in"><div class="idh"><div class="bd">★</div><div><small>LITEFOX V2 RP</small><b>ORFK • SZOLGÁLATI IGAZOLVÁNY</b></div></div>'
+    + '<div class="idt"><div class="av" style="border-color:' + col + ';color:' + col + '">' + esc(ini) + '</div><div><div class="idn">' + esc(n) + '</div><span class="cs">' + esc(cs) + '</span></div></div>'
+    + '<dl class="idr"><dt>Rendfokozat</dt><dd style="color:' + col + '">' + esc(rank) + '</dd><dt>Alosztály</dt><dd>' + esc(dept || '–') + '</dd><dt>Beosztás</dt><dd>' + esc(roles.join(', ') || '–') + '</dd></dl><div class="idbar"></div></div>';
+  idc.style.transform = ''; idm.classList.add('on');
+}
+document.getElementById('roster').addEventListener('click', e => { const m = e.target.closest('.mem'); if (m) showId(+m.dataset.i); });
+document.getElementById('idx').onclick = () => idm.classList.remove('on');
+idm.addEventListener('click', e => { if (e.target === idm) idm.classList.remove('on'); });
+idm.addEventListener('mousemove', e => { const x = e.clientX / innerWidth - .5, y = e.clientY / innerHeight - .5; idc.style.transform = 'perspective(800px) rotateY(' + x * 18 + 'deg) rotateX(' + (-y * 18) + 'deg)'; });
+document.addEventListener('keydown', e => {
+  if (e.key === 'Escape') idm.classList.remove('on');
+  if (!lb.classList.contains('on')) return;
+  if (e.key === '+' || e.key === '=') zoomBy(1.3, 0, 0);
+  if (e.key === '-') zoomBy(1 / 1.3, 0, 0);
+  if (e.key === '0') zoomReset();
+});
+
+// ---- Szabályzat kvíz ----
+const goTab = id => document.querySelector('#nav button[data-t="' + id + '"]').click();
+const QZ = [
+['Melyik rádiófrekvenciára kell felcsatlakozni a szolgálat felvétele után?', ['107 vagy 107.1 MHz', '100 MHz', '112 MHz'], 'A 4.7 pont szerint a szolgálat felvételét követően mindenki a 107 vagy 107.1 MHz frekvenciára csatlakozik és jelent.'],
+['Használhatók az amerikai rádiókódok, például a 10-4 vagy a CODE-3?', ['Nem, használatuk azonnali figyelmeztetést von maga után', 'Igen, bármikor', 'Csak sürgős esetben'], 'A 4.1 és 4.1.1 pont szerint a frakció magyar jogrendre épül, az amerikai rádiófóniák és szkenner kódok tilosak.'],
+['Mikor lehet kerékre lőni üldözés közben?', ['Alapesetben a 10. felszólítás után, és csak forgalomtól elzárt területen vagy külterületen', 'Bármikor, ha a menekülő nem áll meg', 'Belvárosban, ha nincs más lehetőség'], 'A 6.4 pont tiltja a kerékre lövést, a 6.4.1 pedig szűk kivételt ad: leader vagy alleader előbb is adhat tűzparancsot, de minimum a 4. felszólítás után. Belvárosban tilos lövöldözni.'],
+['Ki használhat kisgépfegyvert?', ['Kizárólag a Bűnügyi Bevetési Osztály kommandósai', 'Minden járőr', 'Bárki, aki főtörzsőrmester vagy magasabb rendfokozatú'], 'A 3.2 pont szerint sima járőrnek maroklőfegyvernél nagyobb fegyvert használni szigorúan tilos.'],
+['Teljesíthet egyedül szolgálatot a próbaidős őrmester?', ['Nem, valaki mellé kell csatlakoznia, kivéve ha nincs más tag a szerveren vagy leadertől engedélyt kapott', 'Igen, bármikor', 'Csak éjszaka'], 'Az 5.5 és 5.5.1 pont szerint próbaidős őrmester egyedül nem teljesíthet szolgálatot, kivéve a megnevezett eseteket.'],
+['Mit kell közölni az igazoltatás kezdetén?', ['Nevet, rendfokozatot, osztályt és jelvényszámot', 'Csak a nevet', 'Csak a rendfokozatot és a hívójelet'], 'A 2.2 pont szerint a rendőr az igazoltatás kezdetén igazolja magát: név, rendfokozat, osztály, jelvényszám.'],
+['Használható civil, magántulajdonú jármű szolgálati idő alatt?', ['Nem, kivéve leadertől vagy alleadertől kapott engedéllyel', 'Igen, ha gyorsabb a szolgálati autónál', 'Igen, ha a saját költségén teszi'], 'Az 1.6.1 pont szerint tilos, kivéve leader vagy alleader engedélyével.'],
+['Mikor alkalmazható a sokkoló?', ['Ha a játékos támadó jellegű ellenállást tanúsít, és az intézkedés más eszközzel nem hajtható végre, vagy ha közvetlen veszélyt jelent', 'Szórakozásból, tesztelésre', 'Megfélemlítésre, ha a játékos nem együttműködő'], 'A 3.6 és 3.6.1 pont szerint csak támadó jellegű ellenállásnál vagy közvetlen veszélynél. A 3.7 és 3.8 pont szerint megfélemlítésre és szórakozásból tilos.'],
+['Milyen színre színezheti át a Közlekedésrendészeti Főosztály a rendőri jelleg nélküli Skoda Octavia-t?', ['Pirosra, fehérre, feketére, szürkére vagy az alap gyári kékre', 'Bármilyen színre', 'Rikító sárgára'], 'A 10.1, 10.1.1 és 10.1.2 pont szerint csak a felsorolt színek engedélyezettek, a nagyon élénk, rikító szín nem.']
+];
+let qn = 0, qs = 0;
+function qRender() {
+  const box = document.getElementById('qz');
+  if (qn >= QZ.length) {
+    const pct = qs / QZ.length * 100, msg = pct >= 90 ? 'Kiváló! Alaposan ismered a szabályzatot, jöhet a jelentkezés.' : pct >= 60 ? 'Jó eredmény! Nézd át még egyszer a szabályzatot, és próbáld újra.' : 'Érdemes átolvasnod a Frakció Szabályzatot, utána próbáld újra.';
+    box.innerHTML = '<div class="qp"><i style="width:100%"></i></div><p class="qq" style="text-align:center">Az eredményed</p><div class="qs">' + qs + ' / ' + QZ.length + '</div><p class="qm">' + msg + '</p><div class="qa"><button class="btn" id="qre">Újra</button><button class="btn" id="qsz">Szabályzat</button><button class="btn" id="qap">Jelentkezés</button></div>';
+    document.getElementById('qre').onclick = () => { qn = 0; qs = 0; qRender(); };
+    document.getElementById('qsz').onclick = () => goTab('szab');
+    document.getElementById('qap').onclick = () => goTab('apply');
+    return;
+  }
+  const [q, opts, ex] = QZ[qn], o = opts.map((t, k) => ({t, ok: k === 0})).sort(() => Math.random() - .5);
+  box.innerHTML = '<div class="qp"><i style="width:' + (qn / QZ.length * 100) + '%"></i></div><span class="qc">' + (qn + 1) + ' / ' + QZ.length + ' kérdés</span><p class="qq">' + esc(q) + '</p>' + o.map(x => '<button class="qo" data-ok="' + (x.ok ? 1 : 0) + '">' + esc(x.t) + '</button>').join('') + '<div id="qx"></div>';
+  box.querySelectorAll('.qo').forEach(b => b.onclick = () => {
+    const good = b.dataset.ok === '1';
+    box.querySelectorAll('.qo').forEach(x => { x.disabled = true; if (x.dataset.ok === '1') x.classList.add('ok'); });
+    if (good) qs++; else b.classList.add('bad');
+    document.getElementById('qx').innerHTML = '<div class="qe">' + (good ? '✅ Helyes! ' : '❌ Nem talált. ') + esc(ex) + '</div><button class="btn" id="qnx">' + (qn + 1 < QZ.length ? 'Következő →' : 'Eredmény') + '</button>';
+    document.getElementById('qnx').onclick = () => { qn++; qRender(); };
+  });
+}
+qRender();
+
+// ---- Rádióforgalom (minta) ----
+// ---- Diavetítés ----
+let slide = null; const zp = document.getElementById('zp');
+function slideStop() { clearInterval(slide); slide = null; zp.textContent = '▶'; }
+zp.onclick = () => { if (slide) slideStop(); else { zp.textContent = '⏸'; slide = setInterval(() => open(cur + 1), 3500); } };
+
+// ---- Szolgálati szíréna (hang) ----
+let ac = null, sirOsc = null, sirTimer = null; const sdb = document.getElementById('sndBtn');
+sdb.onclick = () => {
+  if (sirOsc) { sirOsc.stop(); sirOsc = null; clearInterval(sirTimer); sdb.textContent = '🔇 Szíréna: KI'; return; }
+  ac = ac || new (window.AudioContext || window.webkitAudioContext)();
+  const o = ac.createOscillator(), g = ac.createGain(); o.type = 'sawtooth'; g.gain.value = .04; o.connect(g); g.connect(ac.destination);
+  let hi = false; const sw = () => { o.frequency.setTargetAtTime(hi ? 960 : 700, ac.currentTime, .03); hi = !hi; };
+  sw(); o.start(); sirOsc = o; sirTimer = setInterval(sw, 650); sdb.textContent = '🔊 Szíréna: BE';
+};
+
+// ---- Állomány nézetek ----
+const ROWS = [...document.querySelectorAll('#roster .mem')].map(e => e.outerHTML);
+function renderRoster(m) {
+  const R = document.getElementById('roster'), all = TAGOK.map((t, i) => i);
+  if (m === 'list') R.innerHTML = ROWS.join('');
+  else {
+    const groups = m === 'rang'
+      ? Object.keys(RANG).map(k => [k, RANG[k], all.filter(i => TAGOK[i][2][0] === k)])
+      : Object.keys(OSZT).map(k => [k, OSZT[k], all.filter(i => TAGOK[i][2].includes(k))]).concat([['Parancsnoki állomány', '#ffd23f', all.filter(i => !TAGOK[i][2].some(x => OSZT[x]))]]);
+    R.innerHTML = groups.filter(g => g[2].length).map(([n, c, ix]) => '<div class="gh" style="color:' + c + '">' + esc(n) + '<small>' + ix.length + ' fő</small></div>' + ix.map(i => ROWS[i]).join('')).join('');
+  }
+  qi.dispatchEvent(new Event('input'));
+}
+qi.addEventListener('input', () => {
+  document.querySelectorAll('#roster .gh').forEach(h => { let n = h.nextElementSibling, vis = false; while (n && n.classList.contains('mem')) { if (n.style.display !== 'none') vis = true; n = n.nextElementSibling; } h.style.display = vis ? '' : 'none'; });
+});
+const seg = document.getElementById('seg');
+seg.addEventListener('click', e => { const b = e.target.closest('button'); if (!b) return; seg.querySelectorAll('button').forEach(x => x.classList.toggle('on', x === b)); renderRoster(b.dataset.v); });
+
+// ---- Szabályzat: kereső + dióhéjban ----
+const rq = document.getElementById('rq');
+function renderRules(f) {
+  const q = f.trim().toLowerCase(), isNum = /^[0-9.]+$/.test(q);
+  const hl = s => { if (!q || isNum) return esc(s); let o = '', l = s.toLowerCase(), p = 0, k; while ((k = l.indexOf(q, p)) > -1) { o += esc(s.slice(p, k)) + '<mark>' + esc(s.slice(k, k + q.length)) + '</mark>'; p = k + q.length; } return o + esc(s.slice(p)); };
+  let total = 0;
+  const html = SZAB.map(([t, r], i) => {
+    const tm = q && !isNum && t.toLowerCase().includes(q);
+    const rs = (!q || tm) ? r : r.filter(([n, x]) => isNum ? n.startsWith(q) : x.toLowerCase().includes(q));
+    if (!rs.length) return '';
+    total += rs.length;
+    return '<details class="chap"' + (q || i === 0 ? ' open' : '') + '><summary><span class="no">' + (i + 1) + '</span>' + esc(t) + '</summary>' + rs.map(([n, x]) => '<div class="rule' + (n.split('.').length > 2 ? ' sub' : '') + '" id="r-' + n + '"><b>' + n + '</b><span>' + hl(x) + '</span></div>').join('') + '</details>';
+  }).join('');
+  document.getElementById('rules').innerHTML = total ? html : '<div class="none" style="display:block">Nincs találat.</div>';
+}
+rq.addEventListener('input', () => renderRules(rq.value));
+renderRules('');
+const TIPS = [['📻', 'Rádió', '107 vagy 107.1 MHz, magyar fogalmazás – a 10-4 és a CODE-3 tilos', '4.1'], ['👥', 'Járőrzés', 'Egyedül járőrözni tilos (kivételekkel), azonos osztályból egységet kell alkotni', '7.1'], ['🛞', 'Kerékre lövés', 'Alapesetben a 10. felszólítás után, forgalomtól elzárt területen', '6.4.1'], ['🪪', 'Igazoltatás', 'Név, rendfokozat, osztály, jelvényszám', '2.2'], ['🔫', 'Kisgépfegyver', 'Kizárólag a Bűnügyi Bevetési Osztály kommandósai', '3.2'], ['🚗', 'Civil jármű', 'Szolgálatban tilos, csak leader vagy alleader engedélyével', '1.6.1']];
+document.getElementById('tips').innerHTML = TIPS.map(([e, t, x, p]) => '<button class="tip" data-p="' + p + '"><span class="e">' + e + '</span><div><b>' + t + '</b><span>' + x + '</span><em>Szabályzat ' + p + '</em></div></button>').join('');
+document.getElementById('tips').addEventListener('click', e => { const b = e.target.closest('.tip'); if (!b) return; rq.value = b.dataset.p; renderRules(rq.value); document.getElementById('rules').scrollIntoView({behavior: 'smooth', block: 'start'}); });
+function jumpRule(n) {
+  goTab('szab'); rq.value = ''; renderRules('');
+  setTimeout(() => { const el = document.getElementById('r-' + n); if (!el) return; el.closest('details').open = true; el.scrollIntoView({block: 'center', behavior: 'smooth'}); el.classList.add('flash'); setTimeout(() => el.classList.remove('flash'), 2200); }, 80);
+}
+
+// ---- Gyorskerő (Ctrl+K) ----
+const cp = document.getElementById('cp'), cpi = document.getElementById('cpi'), cpl = document.getElementById('cpl'); let cpr = [], cps = 0;
+function cpItems(q) {
+  q = q.trim().toLowerCase(); const out = [];
+  [['Kezdőlap', 'home'], ['Képgaléria', 'gal'], ['Frakció Vezetőség', 'lead'], ['Állomány', 'tagok'], ['Frakció Szabályzat', 'szab'], ['Kvíz', 'quiz'], ['Jelentkezés', 'apply']].forEach(([n, id]) => { if (!q || n.toLowerCase().includes(q)) out.push({ic: '📄', t: n, s: 'Ugrás a fülre', f: () => goTab(id)}); });
+  TAGOK.forEach(([n, cs, rk], i) => { if (q && (n + ' ' + cs + ' ' + rk.join(' ')).toLowerCase().includes(q)) out.push({ic: '🪪', t: n + ' · ' + cs, s: rk.join(', '), f: () => showId(i)}); });
+  if (q) SZAB.forEach(([t, r]) => r.forEach(([n, x]) => { if (x.toLowerCase().includes(q) || n === q) out.push({ic: '📕', t: n + ' – ' + x.slice(0, 70) + (x.length > 70 ? '…' : ''), s: t, f: () => jumpRule(n)}); }));
+  return out.slice(0, 12);
+}
+function cpDraw() { cpr = cpItems(cpi.value); cps = 0; cpl.innerHTML = cpr.length ? cpr.map((x, k) => '<div class="cpr' + (k ? '' : ' on') + '" data-k="' + k + '"><span>' + x.ic + '</span><div><b>' + esc(x.t) + '</b><small>' + esc(x.s) + '</small></div></div>').join('') : '<div class="cpr">Nincs találat.</div>'; }
+function cpClose() { cp.classList.remove('on'); }
+function cpOpen() { cp.classList.add('on'); cpi.value = ''; cpDraw(); cpi.focus(); }
+function cpGo(k) { const x = cpr[k]; if (!x) return; cpClose(); x.f(); }
+cpi.addEventListener('input', cpDraw);
+cpl.addEventListener('click', e => { const r = e.target.closest('.cpr[data-k]'); if (r) cpGo(+r.dataset.k); });
+cpi.addEventListener('keydown', e => {
+  if (e.key === 'ArrowDown' || e.key === 'ArrowUp') { e.preventDefault(); cps = (cps + (e.key === 'ArrowDown' ? 1 : -1) + cpr.length) % Math.max(cpr.length, 1); cpl.querySelectorAll('.cpr').forEach((el, k) => el.classList.toggle('on', k === cps)); }
+  else if (e.key === 'Enter') cpGo(cps);
+});
+cp.addEventListener('click', e => { if (e.target === cp) cpClose(); });
+document.getElementById('cpBtn').onclick = cpOpen;
+document.addEventListener('keydown', e => {
+  if ((e.ctrlKey || e.metaKey) && e.key.toLowerCase() === 'k') { e.preventDefault(); cpOpen(); }
+  else if (e.key === 'Escape') cpClose();
+  else if (e.key === '/' && !/INPUT|TEXTAREA/.test(document.activeElement.tagName)) { e.preventDefault(); cpOpen(); }
+});
+
+// ---- Alapértékeink + jelentkezési lépések + görgetési animáció ----
+const VALS = [['⚖️', 'Realitás', 'A frakció a valóságot igyekszik tükrözni, magyar jogrendre épül.'], ['🤝', 'Tisztelet', 'Mindenki felé megadjuk az elvárható tiszteletet, akkor is, ha mások nem így tesznek.'], ['🎖️', 'Hierarchia', 'Egységes, hierarchikus felépítés, világos rendfokozati rendszerrel.'], ['👥', 'Csapatmunka', 'Páros járőrzés, közös egységek, egymásra figyelés a rádión.']];
+document.getElementById('home').insertAdjacentHTML('beforeend', '<h3 class="t rv" style="margin-top:70px">Alapértékeink</h3><div class="vals">' + VALS.map(([e, t, x]) => '<div class="val rv"><span class="e">' + e + '</span><b>' + t + '</b><p>' + x + '</p></div>').join('') + '</div>');
+const ST = [['Töltsd ki az űrlapot', 'Kattints a Jelentkezés gombra, és válaszolj a kérdésekre.'], ['Elbírálás', 'A vezetőség átnézi a jelentkezésedet.'], ['Próbaidő', 'Próbaidős őrmesterként kezdesz, és társ mellett teljesítesz szolgálatot.'], ['Teljes jogú tag', 'A próbaidő után a rendfokozati rendszer teljes jogú részese leszel.']];
+document.querySelector('#apply .why').insertAdjacentHTML('afterend', '<h4 class="sh rv">Hogyan zajlik a jelentkezés?</h4><div class="steps">' + ST.map(([t, x], i) => '<div class="stp rv"><i>' + (i + 1) + '</i><b>' + t + '</b><p>' + x + '</p></div>').join('') + '</div>');
+const io = new IntersectionObserver(es => es.forEach(en => { if (en.isIntersecting) { en.target.classList.add('in'); io.unobserve(en.target); } }), {threshold: .15});
+document.querySelectorAll('.rv').forEach((el, i) => { el.style.transitionDelay = (i % 4) * 80 + 'ms'; io.observe(el); });
+
+const sleep = ms => new Promise(r => setTimeout(r, ms));
+const rl = document.getElementById('rl');
+function radioSeq() {
+  const pick = () => TAGOK[Math.floor(Math.random() * TAGOK.length)][1];
+  const a = pick(); let b = pick(); while (b === a) b = pick();
+  return [[a, 'Központ, ' + a + ', szolgálatot felvettem, a 107-es frekvencián jelentkezem.'], ['KÖZPONT', 'Vettem, ' + a + '. Jó szolgálatot.'], [b, 'Központ, ' + b + ', járőrszolgálatot megkezdtem.'], ['KÖZPONT', 'Vettem, ' + b + '.'], [a, 'Központ, ' + a + ', közlekedési ellenőrzést hajtok végre.'], ['KÖZPONT', 'Vettem, jó munkát.']];
+}
+(async function radioLoop() {
+  let q = [];
+  for (;;) {
+    if (!document.getElementById('home').classList.contains('on')) { await sleep(800); continue; }
+    if (!q.length) q = radioSeq();
+    const [w, t] = q.shift(), d = document.createElement('div');
+    d.innerHTML = '<b class="' + (w === 'KÖZPONT' ? 'k' : '') + '">' + esc(w) + '</b> › <span></span>';
+    rl.appendChild(d); while (rl.children.length > 4) rl.removeChild(rl.firstChild);
+    const sp = d.querySelector('span');
+    for (let i = 1; i <= t.length; i++) { sp.textContent = t.slice(0, i); await sleep(22); }
+    await sleep(1300);
+  }
+})();
 lb.onclick = e => { if (e.target === lb) close(); };
 document.addEventListener('keydown', e => {
   if (!lb.classList.contains('on')) return;
